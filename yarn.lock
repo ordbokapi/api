@@ -154,8 +154,8 @@ __metadata:
   linkType: hard
 
 "@apollo/server@npm:^5.5.0":
-  version: 5.5.2
-  resolution: "@apollo/server@npm:5.5.2"
+  version: 5.5.4
+  resolution: "@apollo/server@npm:5.5.4"
   dependencies:
     "@apollo/cache-control-types": "npm:^1.0.3"
     "@apollo/server-gateway-interface": "npm:^2.0.0"
@@ -181,7 +181,7 @@ __metadata:
     whatwg-mimetype: "npm:^4.0.0"
   peerDependencies:
     graphql: ^16.11.0
-  checksum: 10c0/0cfb746bb654b1716ec9f9bab88c14665def6269cd0715bda953cb650f33363c70c80c0a251fdc602c72a9d28ad532a5ffe80b30517b74ead22f94a897dbed37
+  checksum: 10c0/aa5778c2dbe3350abafd549bdb59917962f4e905cf62f1c6a12de9fda98f0dcee21486d1b027b8dd2e164f984a0a221078a617e6be2191ee49999bf5f0e46949
   languageName: node
   linkType: hard
 
