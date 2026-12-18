@@ -5413,9 +5413,9 @@ __metadata:
   linkType: hard
 
 "meilisearch@npm:^0.64.0":
-  version: 0.64.0
-  resolution: "meilisearch@npm:0.64.0"
-  checksum: 10c0/9eb776e256ce50dba9f8f58a92664a46f6c1bba77869b3fb905087381f6feeeebc211486cdbcc64e8fca404deaef65c231d37ea54f3597a313b715c73da80f34
+  version: 0.64.1
+  resolution: "meilisearch@npm:0.64.1"
+  checksum: 10c0/b6ee7d9cfd3c4775b0dfb1ab6bfdc8a75d2555b073d0edf48e70e0673650ac053198a0b1b3152889f3200b53f81f059efa66362defc1775fc49696ea280e140f
   languageName: node
   linkType: hard
 
