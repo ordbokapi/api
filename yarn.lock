@@ -5324,9 +5324,9 @@ __metadata:
   linkType: hard
 
 "lru-cache@npm:^11.0.0, lru-cache@npm:^11.1.0, lru-cache@npm:^11.3.5":
-  version: 11.6.0
-  resolution: "lru-cache@npm:11.6.0"
-  checksum: 10c0/ed8fa3a937130f927be3aca00c58293841bf516dea3fe1e7de11d685941fc9c090dc3345d8e664647af4d4b3c9d095913b7f7eb5ba345068903efb66c940c8a3
+  version: 11.6.6
+  resolution: "lru-cache@npm:11.6.6"
+  checksum: 10c0/b81a341c6b556f505ad8376789416b93c33aba618ad9f8dbfd8d1516ec8f800f3221bb5d2cbb5103daf8ddc8573302d30f1ac8f5e1a5862078b7df0c98db9a04
   languageName: node
   linkType: hard
 
