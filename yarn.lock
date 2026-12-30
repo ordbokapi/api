@@ -2091,11 +2091,11 @@ __metadata:
   linkType: hard
 
 "@testcontainers/postgresql@npm:^12.0.0":
-  version: 12.2.3
-  resolution: "@testcontainers/postgresql@npm:12.2.3"
+  version: 12.2.4
+  resolution: "@testcontainers/postgresql@npm:12.2.4"
   dependencies:
-    testcontainers: "npm:^12.2.3"
-  checksum: 10c0/ddb5b5d64c6715ddbd07a5ca0fe3d05279c4224a7fbd5c8084d92f4b90945ce0709e42160a3ad529ddcbe23e69e5911b60b6f26922776398c5bc5b2df1f57c73
+    testcontainers: "npm:^12.2.4"
+  checksum: 10c0/098365f8f91fc33fa3a0c12f916f7df0f865ac9ec73806c36c6384fc32d00f2464b4f3420a8396ee2f4c225a229c07659cadf92a148250cdb778b135d3f62a31
   languageName: node
   linkType: hard
 
@@ -7301,9 +7301,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"testcontainers@npm:^12.0.0, testcontainers@npm:^12.2.3":
-  version: 12.2.3
-  resolution: "testcontainers@npm:12.2.3"
+"testcontainers@npm:^12.0.0, testcontainers@npm:^12.2.4":
+  version: 12.2.4
+  resolution: "testcontainers@npm:12.2.4"
   dependencies:
     "@balena/dockerignore": "npm:^1.0.2"
     "@types/dockerode": "npm:^4.0.2"
@@ -7320,7 +7320,7 @@ __metadata:
     tar-stream: "npm:^3.2.2"
     tmp: "npm:^0.2.7"
     undici: "npm:^8.14.1"
-  checksum: 10c0/c9e8189a61ab49f59d32d2eece1d1fc54933a561411e558d3aebc135aadf198dd4480fddef812fd3d87eab3ee756971147972ba52c65384f22de5f2be97d47fa
+  checksum: 10c0/bb09f1ceadb012429ebebc56b90e7de5fc91abc1b453bafc18293e910131a15169304556fdd3808a6e71d0df6bc273c2e5f5c4f781d6bafb87da9883d63e95f1
   languageName: node
   linkType: hard
 
